@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Spesial</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .video-container {
+            width: 360px;      /* ukuran potret */
+            height: 640px;     /* rasio vertikal */
+            box-shadow: 0 0 25px rgba(255,255,255,0.3);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <iframe 
+            src="https://drive.google.com/file/d/1_UANUXBefSn8mPxP5qFftsSvlAVZ3KCA/preview" 
+            allow="autoplay">
+        </iframe>
+    </div>
+
+</body>
+</html>
